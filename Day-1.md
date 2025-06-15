@@ -1,6 +1,6 @@
 
 
-### 📅 Day 1 – Construction & Assembly: EasyDraw V2
+### 📅 Day 1 – Construction & Assembly
 
 ---
 
