@@ -14,7 +14,7 @@ To begin the mechanical construction of the **EasyDraw V2** by assembling its ph
 
 * Unboxed and identified all components required for the **EasyDraw V2** build, including frame pieces, fasteners, and mechanical parts.
 * Followed the provided assembly manual and began construction of the main frame and drawing arm.
-* Carefully assembled the base, arms, and motor mounts using screwdrivers and Allen keys.
+* Carefully assembled the base, motor mounts and one arm.
 * Cross-checked each connection for tightness and adjusted parts where necessary to achieve smooth movement.
 
 ---
@@ -22,7 +22,7 @@ To begin the mechanical construction of the **EasyDraw V2** by assembling its ph
 ### 🔍 Observations
 
 * All parts fit properly with no defects or mismatches in size or design.
-* Structural integrity was solid, and the movement of mechanical arms was smooth and unhindered.
+* Structural integrity was solid, and the movement of the one assembled mechanical arm was smooth and unhindered.
 
 
 ---
