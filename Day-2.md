@@ -2,7 +2,7 @@
 
 ---
 
-### 📅 Day 2 – Assembly Completion & Coding: EasyDraw V2
+### 📅 Day 2 – Assembly Completion & Coding:
 
 ---
 
