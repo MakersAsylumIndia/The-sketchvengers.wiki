@@ -38,6 +38,6 @@ To complete the full mechanical assembly of the **EasyDraw V2**, verify smooth f
 * Fine-tune mechanical parts for accuracy in pen placement and movement.
 * Prepare for the first test drawing with the fully assembled EasyDraw V2.
 
----
+![image](https://github.com/user-attachments/assets/863b0a0e-1599-4c91-bc9f-d1bd12a8f374)
 
 
