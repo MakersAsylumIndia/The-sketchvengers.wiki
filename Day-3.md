@@ -37,3 +37,4 @@ To initiate hardware prototyping by creating a cardboard model of a screen holde
 
 ---
 
+![](https://s.cplry.com/MjY0MjQ0MTU3KzE)
