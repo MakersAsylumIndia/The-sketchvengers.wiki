@@ -7,13 +7,13 @@
 
 ### ✅ Objective
 
-To initiate hardware prototyping by creating a cardboard model and begin digital design of a **coil-based lifting mechanism** for vertical motion. Additionally, begin **software setup** for board communication and control.
+To initiate hardware prototyping by creating a cardboard model of a screen holder and begin digital design of a **coil-based lifting mechanism and screen holder ** for vertical motion. Additionally, begin **software setup** for board communication and control.
 
 ---
 
 ### 🛠 What We Did
 
-* Designed and built a **cardboard prototype** to visualize and test form and movement for a vertical lift mechanism.
+* Designed and built a **cardboard prototype** to visualize and test form of screen holder.
 * Began detailed CAD modeling of a **coil mechanism** in **AutoDesk Fusion 360**, intended to enable the bot to move up and down smoothly.
 * Started installation of necessary **software and drivers** for interfacing the board with the laptop.
 * Attempted to connect the control board to the computer to initiate data communication and perform initial tests.
