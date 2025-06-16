@@ -35,6 +35,4 @@ To initiate hardware prototyping by creating a cardboard model of a screen holde
 * Finalize the Fusion 360 design for the coil mechanism and prepare for 3D printing.
 * Plan integration of the vertical lift with the rest of the EasyDraw system.
 
----
-
-![](https://s.cplry.com/MjY0MjQ0MTU3KzE)
+![IMG-20250616-WA0026(1)](https://github.com/user-attachments/assets/750f248f-4669-44ee-b81c-fe637dc2d92b)
