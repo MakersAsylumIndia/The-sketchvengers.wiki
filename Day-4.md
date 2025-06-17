@@ -1,37 +1,39 @@
-📅 Day 4 – Mechanical Fixes, Driver Issues & G-code Testing
-✅ Objective
-To resolve mechanical inconsistencies in the X and Y-axis belt systems, troubleshoot relay driver errors, and initiate end-to-end testing of G-code transmission to the EasyDraw V2.
+### 📅 Day 4 – Mechanical Fixes, Driver Issues & G-code Testing
 
-🛠 What We Did
+---
 
-Realigned and fixed the belt on one axis to ensure tension and prevent slippage during operation.
+### ✅ Objective
 
-Continued work on the second axis belt and diagnosed a vibration-related error affecting smooth movement.
+To resolve mechanical belt issues on both axes, troubleshoot relay driver malfunctions affecting motor operation, and test G-code transmission for the EasyDraw V2.
 
-Identified a critical hardware fault: a broken screw in one of the motor relay drivers was causing one motor to malfunction.
+---
 
-Resolved the belt issues on both axes, restoring smooth and consistent movement.
+### 🛠 What We Did
 
-Discovered that the faulty relay driver had short-circuited a laptop charger during operation.
+* Realigned and fixed the belt on one axis to restore smooth motion.
+* Worked on the second axis to reduce vibration and ensure stable belt movement.
+* Identified a faulty motor relay driver caused by a broken screw that prevented one motor from functioning.
+* Successfully fixed belt alignment and tensioning across both axes.
+* Observed that the broken relay caused a short circuit, damaging a laptop charger.
+* Figured out the method to send G-code commands to the EasyDraw V2 system.
+* Performed an initial G-code transmission test, attempting to draw with the machine.
 
-Successfully figured out how to transmit G-code directly to the EasyDraw V2.
+---
 
-Attempted a test run using sample G-code files.
+### 🔍 Observations
 
-🔍 Observations
+* Belt fixes significantly improved motion consistency and reduced unwanted vibrations.
+* One motor relay driver was damaged due to poor physical contact, which led to motor failure and power issues.
+* The relay shorted and caused the laptop charger to malfunction, emphasizing the importance of secure connections.
+* G-code was transmitted, but the machine did not execute the drawing correctly—pointing to possible firmware or interpretation errors.
 
-Mechanical belt fixes significantly improved axis stability and reduced unwanted vibrations.
+---
 
-The broken relay driver was confirmed to be responsible for both the motor failure and the charger short circuit.
+### 🧰 Next Steps
 
-G-code was successfully sent to the machine, but the system did not follow the commands accurately — likely due to a mismatch in code interpretation or firmware configuration.
+* Replace or repair the damaged relay driver module.
+* Conduct isolated motor tests to confirm hardware integrity.
+* Debug the G-code parsing logic and verify firmware compatibility.
+* Test complete G-code drawings once motor responsiveness is restored.
 
-🧰 Next Steps
-
-Replace or repair the damaged motor relay driver to restore full functionality.
-
-Debug the G-code interpretation issue and verify compatibility with the control software.
-
-Conduct further isolated motor tests to confirm command response and calibration.
-
-Begin preparing controlled test drawings to validate G-code execution accuracy.
+---
