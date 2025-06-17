@@ -1,3 +1,5 @@
+
+***
 ### 📅 Day 4 – Mechanical Fixes, Driver Issues & G-code Testing
 
 ---
@@ -34,3 +36,12 @@ To resolve mechanical belt issues on both axes, troubleshoot relay driver malfun
 * Conduct isolated motor tests to confirm hardware integrity.
 * Debug the G-code logic and verify firmware compatibility.
 * Test complete G-code drawings once motor responsiveness is restored.
+
+``
+
+
+https://github.com/user-attachments/assets/86833e22-3a41-4747-9844-e620b071996a
+
+
+https://github.com/user-attachments/assets/d0357430-afdb-4a50-81cc-27ea6bcdaf25
+
