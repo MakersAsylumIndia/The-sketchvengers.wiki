@@ -7,7 +7,7 @@
 
 ### ✅ Objective
 
-To initiate hardware prototyping by creating a cardboard model of a screen holder and begin digital design of a **coil-based lifting mechanism and screen holder ** for vertical motion. Additionally, begin **software setup** for board communication and control.
+To initiate hardware prototyping by creating a cardboard model of a screen holder and begin digital design of a **coil-based lifting mechanism and screen holder** for vertical motion. Additionally, begin **software setup** for board communication and control.
 
 ---
 
