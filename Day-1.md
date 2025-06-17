@@ -1,6 +1,4 @@
-
-
-### 📅 Day 1 – Construction & Assembly
+📅 Day 1 – Construction & Assembly
 
 ---
 
