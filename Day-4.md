@@ -4,7 +4,7 @@
 
 ### ✅ Objective
 
-To resolve mechanical belt issues on both axes, troubleshoot relay driver malfunctions affecting motor operation, and test G-code transmission for the EasyDraw V2.
+To resolve mechanical belt issues on both axes, troubleshoot relay driver malfunctions affecting motor operation, and test G-code transmission for the *EasyDraw V2*.
 
 ---
 
@@ -14,7 +14,6 @@ To resolve mechanical belt issues on both axes, troubleshoot relay driver malfun
 * Worked on the second axis to reduce vibration and ensure stable belt movement.
 * Identified a faulty motor relay driver caused by a broken screw that prevented one motor from functioning.
 * Successfully fixed belt alignment and tensioning across both axes.
-* Observed that the broken relay caused a short circuit, damaging a laptop charger.
 * Figured out the method to send G-code commands to the EasyDraw V2 system.
 * Performed an initial G-code transmission test, attempting to draw with the machine.
 
@@ -33,7 +32,5 @@ To resolve mechanical belt issues on both axes, troubleshoot relay driver malfun
 
 * Replace or repair the damaged relay driver module.
 * Conduct isolated motor tests to confirm hardware integrity.
-* Debug the G-code parsing logic and verify firmware compatibility.
+* Debug the G-code logic and verify firmware compatibility.
 * Test complete G-code drawings once motor responsiveness is restored.
-
----
