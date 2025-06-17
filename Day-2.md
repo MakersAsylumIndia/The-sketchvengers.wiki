@@ -1,7 +1,3 @@
-
-
----
-
 ### 📅 Day 2 – Assembly Completion & Coding:
 
 ---
